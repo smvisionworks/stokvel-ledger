@@ -1,0 +1,9 @@
+{
+  "name": "stokvel-ledger",
+  "version": "1.0.0",
+  "description": "Tamper-evident double-entry ledger for savings groups",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}

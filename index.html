@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stokvel ledger</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Stokvel ledger</h1>
+  <p>A savings group's money, in a record nobody can quietly change. These members are invented.</p>
+</header>
+<main>
+  <section class="top" aria-label="Summary">
+    <div><span>In the bank</span><strong id="bank"></strong></div>
+    <div><span>Next payout</span><strong id="next"></strong></div>
+    <div id="status" role="status"></div>
+  </section>
+
+  <section>
+    <h2>Members</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Name</th><th class="n">Paid in, less received</th><th>Approve payout</th><th></th></tr></thead>
+      <tbody id="members"></tbody>
+    </table></div>
+    <div class="actions">
+      <button id="payout" class="main"></button>
+      <button id="everyone">Everyone contributes</button>
+    </div>
+    <p id="message" role="alert"></p>
+  </section>
+
+  <section>
+    <h2>Ledger</h2>
+    <div class="scroll"><table>
+      <thead><tr><th class="n">No.</th><th>Date</th><th>What happened</th><th class="n">Amount</th><th>Fingerprint</th><th></th></tr></thead>
+      <tbody id="entries"></tbody>
+    </table></div>
+    <p id="empty">No entries yet. Record a contribution to start.</p>
+    <div class="actions">
+      <button id="tamper">Try to cheat: change an old amount</button>
+      <button id="reset">Start again</button>
+    </div>
+  </section>
+</main>
+<footer><a href="https://github.com/smvisionworks/stokvel-ledger">Code and design notes</a></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
